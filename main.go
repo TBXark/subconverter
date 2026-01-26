@@ -7,7 +7,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/TBXark/subconverter/api"
+	"github.com/tbxark/subconverter/api"
 )
 
 var BuildVersion = "dev"

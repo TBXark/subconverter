@@ -3,8 +3,8 @@ package api
 import (
 	"net/http"
 
-	"github.com/TBXark/subconverter/converter"
 	"github.com/gin-gonic/gin"
+	"github.com/tbxark/subconverter/converter"
 )
 
 func NewEngine() *gin.Engine {
