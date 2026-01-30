@@ -1,4 +1,4 @@
-module github.com/tbxark/subconverter
+module github.com/tbxark-arc/subconverter
 
 go 1.24.0
 
